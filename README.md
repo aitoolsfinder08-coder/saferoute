@@ -1,2 +1,2 @@
 # saferoute-connect
-Crisis safety app
+Crisis safety app - daily check-in, danger map, emergency beacon
